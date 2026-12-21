@@ -20,4 +20,4 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.base.sha }}
           persist-credentials: false
-      - uses: gagoar/pr-brief@a9f2694d15d554c1f1b82c96aaab86a2daf4f182 # v0
+      - uses: gagoar/pr-brief@26703a11aaad26d0d5e5fbeb17f5e9cebe1f83ea # v0
